@@ -15,3 +15,9 @@ python -m unittest discover -s tests -v
 `text_key_utils.slugify(text)` converts words separated by whitespace into a lowercase,
 hyphen-separated key. Leading and trailing whitespace is ignored and consecutive whitespace
 separates words only once. Empty or whitespace-only input produces an empty string.
+
+## Numeric bounds sample
+
+`value_bounds.clamp(value, lower, upper)` returns the value limited to the inclusive
+interval `[lower, upper]`. Inputs in this demo use valid numeric bounds.
+The sample contains an intentionally seeded edge-case bug for regression testing.
